@@ -1,0 +1,3 @@
+[submodule "miyou-pet"]
+	path = miyou-pet
+	url = https://github.com/mo-557520/aicode-miyou-pet.git
