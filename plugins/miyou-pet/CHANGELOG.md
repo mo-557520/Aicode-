@@ -1,6 +1,6 @@
 # 更新日志
 
-此前版本见 [GitHub Releases](https://github.com/mo-557520/aicode-miyou-pet/releases)。
+此前版本见 [GitHub Releases](https://github.com/mo-557520/Aicode-/releases)。
 
 ## 0.13.4
 
