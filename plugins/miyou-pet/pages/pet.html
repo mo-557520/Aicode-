@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Fairy</title>
+    <link rel="stylesheet" href="./styles/pet.css?v=0.13.4" />
+    <script src="/__aicode/aicode.js"></script>
+  </head>
+  <body>
+    <div id="wrap">
+    <div id="fairy" class="is-awaiting-settings" aria-hidden="true">
+      <div class="stage">
+        <div class="art">
+          <div class="bobber">
+            <svg viewBox="0 0 132 112" role="img" aria-label="Fairy">
+              <defs>
+                <filter id="fairy-glow" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="4" />
+                </filter>
+                <filter id="fairy-grain" x="0%" y="0%" width="100%" height="100%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+                  <feColorMatrix type="saturate" values="0" />
+                </filter>
+                <clipPath id="fairy-body-clip"><circle cx="66" cy="56" r="47" /></clipPath>
+                <radialGradient id="fairy-aura" cx="50%" cy="50%" r="50%">
+                  <stop class="fairy-aura-a" offset="55%" stop-opacity="0" />
+                  <stop class="fairy-aura-a" offset="78%" stop-opacity="0.34" />
+                  <stop class="fairy-aura-b" offset="100%" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="fairy-sweep" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+                  <stop offset="50%" stop-color="#eaf2ff" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+                </linearGradient>
+                <clipPath id="fairy-eye-clip"><circle cx="66" cy="56" r="33" /></clipPath>
+                <clipPath id="fairy-top-clip"><path d="M0 0 H132 V52 Q66 64 0 52 Z" /></clipPath>
+              </defs>
+              <rect class="bounds" x="1" y="1" width="130" height="110" rx="8" fill="none" stroke="#b6bcc9" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+              <g class="fish">
+                <rect class="halo fairy-halo" x="2" y="-4" width="128" height="120" rx="32" fill="none" stroke-width="3.6" />
+                <rect class="halo halo2 fairy-halo" x="2" y="-4" width="128" height="120" rx="32" fill="none" stroke-width="3.6" />
+                <circle class="bub fairy-bub" cx="112" cy="44" r="3.2" opacity="0.9" />
+                <circle class="bub b2 fairy-bub" cx="120" cy="32" r="2.3" opacity="0.7" />
+                <circle class="bub b3 fairy-bub" cx="104" cy="24" r="1.8" opacity="0.6" />
+                <circle class="aura" cx="66" cy="56" r="62" fill="url(#fairy-aura)" />
+                <circle cx="66" cy="56" r="47" fill="#3f74e0" opacity="0.28" />
+                <circle class="rim fairy-rim-soft" cx="66" cy="56" r="53" fill="none" stroke-width="16" opacity="0.17" filter="url(#fairy-glow)" />
+                <circle class="rim fairy-rim-mid" cx="66" cy="56" r="49.5" fill="none" stroke-width="10" opacity="0.38" filter="url(#fairy-glow)" />
+                <circle class="rim fairy-rim-hot" cx="66" cy="56" r="49" fill="none" stroke-width="5" opacity="0.72" filter="url(#fairy-glow)" />
+                <circle class="fairy-body" cx="66" cy="56" r="47" />
+                <g class="spin" clip-path="url(#fairy-body-clip)">
+                  <circle class="fairy-deep-stroke" cx="66" cy="56" r="36" fill="none" stroke-width="5" />
+                  <rect class="fairy-deep" x="33" y="23" width="66" height="66" rx="5" />
+                </g>
+                <g class="eye-open eye-awake">
+                  <circle cx="66" cy="56" r="32" fill="#f2f6ff" />
+                  <circle class="fairy-shadow" cx="66" cy="56" r="30" fill="none" stroke-width="3.4" opacity="0.38" filter="url(#fairy-glow)" />
+                  <g class="look">
+                    <circle class="fairy-gray" cx="66" cy="56" r="23.4" />
+                    <circle class="sky-glow" cx="66" cy="56" r="15.5" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.17" filter="url(#fairy-glow)" />
+                    <circle class="sky-glow" cx="66" cy="56" r="19" fill="none" stroke="#ffffff" stroke-width="3.6" opacity="0.09" filter="url(#fairy-glow)" />
+                    <circle class="sky-glow" cx="66" cy="56" r="15.5" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.55" filter="url(#fairy-glow)" />
+                    <circle class="fairy-sky" cx="66" cy="56" r="15.5" />
+                    <circle class="fairy-pupil" cx="66" cy="56" r="12.5" />
+                    <circle cx="78" cy="70" r="7" fill="#ffffff" />
+                  </g>
+                </g>
+                <g clip-path="url(#fairy-body-clip)">
+                  <rect class="grain" x="19" y="9" width="94" height="94" filter="url(#fairy-grain)" />
+                </g>
+                <g class="eye-closed">
+                  <circle class="fairy-deep" cx="66" cy="56" r="38.5" />
+                  <path d="M40 56 Q66 74 92 56" stroke="#f2f6ff" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9" />
+                </g>
+                <g clip-path="url(#fairy-eye-clip)">
+                  <rect class="sweep" x="33" y="10" width="66" height="16" fill="url(#fairy-sweep)" opacity="0" />
+                </g>
+                <g class="eye-drowsy">
+                  <g class="drowsy-anim">
+                    <g clip-path="url(#fairy-top-clip)">
+                      <circle class="fairy-deep" cx="66" cy="56" r="38.5" />
+                    </g>
+                    <path class="lid-edge" d="M33 52 Q66 64 99 52" stroke="#e8f1ff" stroke-width="2.4" fill="none" stroke-linecap="round" filter="url(#fairy-glow)" opacity="0.95" />
+                  </g>
+                </g>
+                <g clip-path="url(#fairy-body-clip)">
+                  <rect class="scan" x="19" y="9" width="94" height="16" fill="url(#fairy-sweep)" />
+                </g>
+              </g>
+              <g class="paimon-body">
+                <image class="paimon-img" href="./paimon-anim.svg?v=0.13.4" x="24" y="0" width="84" height="112" preserveAspectRatio="xMidYMid meet" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <script src="./pet.js?v=0.13.4"></script>
+  </body>
+</html>
