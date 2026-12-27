@@ -1,3 +1,6 @@
 [submodule "miyou-pet"]
 	path = miyou-pet
 	url = https://github.com/mo-557520/aicode-miyou-pet.git
+[submodule "container-space-manager"]
+	path = container-space-manager
+	url = https://github.com/mo-557520/aicode-container-space-manager.git
